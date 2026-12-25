@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/api/students/2
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Amit Kumar\",\r
+
+    \    \"email\": \"amit@gmail.com\",\r
+
+    \    \"phone\": \"9876543210\",\r
+
+    \    \"course\": \"BCA - Artificial Intelligence\"\r
+
+    }"
+order: 4000
